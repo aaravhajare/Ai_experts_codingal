@@ -7,7 +7,7 @@ import requests
 API_URL = "https://router.huggingface.co/v1/chat/completions"
 
 # Set HF_TOKEN in your Windows environment before running.
-API_KEY = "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"
+API_KEY = os.environ["API_KEY"]
 
 MODELS = [
     "zai-org/GLM-4.5V",

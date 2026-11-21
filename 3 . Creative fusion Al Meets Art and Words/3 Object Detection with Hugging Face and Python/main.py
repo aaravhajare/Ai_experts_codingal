@@ -12,7 +12,7 @@ MODEL = "facebook/detr-resnet-101"
 API = f"https://router.huggingface.co/hf-inference/models/{MODEL}"
 
 # Set the HF_API_KEY environment variable before running this script.
-API_KEY = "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"
+API_KEY = os.environ["API_KEY"]
 
 ALLOWED = {
     ".jpg", ".jpeg", ".png", ".bmp",

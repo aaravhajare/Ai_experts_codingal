@@ -2,6 +2,8 @@ import requests , base64 , os , re , time
 from PIL import Image
 from colorama import init , Fore , Style
 
+HF_API_KEY = os.environ["API_KEY"]
+
 
 init(autoreset=True)
 

@@ -3,10 +3,10 @@ import time
 
 from huggingface_hub import InferenceClient
 from PIL import Image, ImageEnhance, ImageFilter
-
+from config import HF_TOKEN
 
 # Get your Hugging Face token from an environment variable.
-HF_TOKEN = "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"
+
 
 if not HF_TOKEN:
     raise ValueError(
