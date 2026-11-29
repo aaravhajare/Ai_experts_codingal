@@ -1,0 +1,2 @@
+
+Groq_API_KEY = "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"
