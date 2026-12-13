@@ -2,7 +2,7 @@
 from openai import OpenAI
 from config import Groq_API_KEY
 
-GROQ_URL = "https://api.groq.com/openai/v1"
+GROQ_URL = "https://openrouter.ai/api/v1"
 MODELS = MODELS = ["openai/gpt-oss-120b"]
 
 def generate_response(prompt :str , temp : float = 0.3 , max_tokens : int = 512) -> str :

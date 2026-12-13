@@ -4,7 +4,7 @@ import time
 
 
 def temp_prompt_activity() :
-
+ss
     print("=" * 70)
     print("Advanced prompt engeenering : temprature + instructions")
     print("=" * 70)

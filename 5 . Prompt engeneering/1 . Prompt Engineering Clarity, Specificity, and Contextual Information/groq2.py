@@ -4,7 +4,7 @@ from config import Groq_API_KEY
 
 from openai import OpenAI
 
-GROQ_URL = "https://api.groq.com/openai/v1"
+GROQ_URL = "https://openrouter.ai/api/v1"
 MODELS = getattr(config, "GROQ_MODELS", ["openai/gpt-oss-20b", "openai/gpt-oss-120b", "qwen/qwen3.8-27b", "allam-2-7b"])
 
 

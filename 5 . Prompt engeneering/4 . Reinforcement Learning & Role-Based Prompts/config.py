@@ -1,0 +1,1 @@
+open_router_Api_key = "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"
